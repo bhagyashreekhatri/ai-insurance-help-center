@@ -1,0 +1,362 @@
+[
+  {
+    "id": "faq_001",
+    "category": "Claims",
+    "question": "How do I submit a car accident claim?",
+    "answer": "To submit a car accident claim: 1) Report the accident to the police within 24 hours and get a police report. 2) Notify Great Eastern within 3 days of the accident by calling our hotline 1800-248-2000. 3) Complete the Motor Accident Report form available on our website or at any branch. 4) Submit supporting documents: police report, photos of the damage, repair estimates, driving licence, and vehicle registration. 5) Our claims officer will assess and contact you within 3-5 business days. 6) Approved claims are paid directly to the workshop or reimbursed to you.",
+    "tags": ["car", "motor", "accident", "claim", "vehicle", "submit"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_002",
+    "category": "Claims",
+    "question": "How long does it take to process an insurance claim?",
+    "answer": "Claim processing times vary by type: Motor claims typically take 7-14 business days after all documents are received. Medical/hospitalisation claims take 5-10 business days. Life insurance claims take 14-21 business days. Travel claims take 7-14 business days. Complex or disputed claims may take longer. You can track your claim status online via My Account portal or call our hotline. To speed up processing, ensure all documents are complete and accurate when submitted.",
+    "tags": ["claim", "processing", "time", "duration", "how long", "status"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_003",
+    "category": "Claims",
+    "question": "What documents do I need to file a claim?",
+    "answer": "Required documents depend on claim type. For all claims: completed claim form, policy number, NRIC/passport copy. For motor claims: police report, photos of damage, repair quotes, driving licence. For medical claims: original hospital bills, medical reports, doctor's memo, discharge summary. For death claims: death certificate, coroner's report if applicable, claimant's NRIC. For travel claims: travel itinerary, proof of loss, police report (for theft), medical receipts. Always keep original documents. Digital copies are accepted for some claim types.",
+    "tags": ["documents", "claim", "required", "paperwork", "file", "submit"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_004",
+    "category": "Claims",
+    "question": "Can I track my claim status online?",
+    "answer": "Yes, you can track your claim status through multiple channels: 1) Login to My Account at greateasternlife.com using your SingPass or username/password. 2) Navigate to 'My Claims' section to see real-time status updates. 3) You will also receive SMS and email notifications at each stage. 4) Call our 24-hour hotline at 1800-248-2000 with your claim reference number. 5) Visit any Great Eastern branch with your policy number and NRIC. Status updates include: Received, Under Review, Additional Documents Required, Approved, or Paid.",
+    "tags": ["track", "claim", "status", "online", "check", "progress"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_005",
+    "category": "Claims",
+    "question": "My claim was rejected. What can I do?",
+    "answer": "If your claim is rejected: 1) Review the rejection letter carefully — it states the specific reason. 2) You have the right to appeal within 30 days of the rejection notice. 3) Write a formal appeal letter addressing the rejection reason with supporting evidence. 4) Submit new evidence or clarification documents if applicable. 5) If still unresolved, escalate to the Financial Industry Disputes Resolution Centre (FIDReC) — a free, independent service. 6) You may also contact MAS (Monetary Authority of Singapore) if regulatory breaches are suspected. Most rejections are due to incomplete documentation or policy exclusions.",
+    "tags": ["rejected", "claim", "appeal", "dispute", "denied", "escalate"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_006",
+    "category": "Claims",
+    "question": "How do I make a hospitalisation claim?",
+    "answer": "For hospitalisation claims: 1) If hospitalised at a panel hospital, present your insurance card at admission — cashless claims are processed directly. 2) For non-panel hospitals, pay the bill and claim reimbursement. 3) Within 30 days of discharge, submit: original hospital bills, itemised statement, medical report, discharge summary, doctor's memo, and completed claim form. 4) Submit via My Account portal, email, or at any branch. 5) Claims are assessed within 5-10 business days. 6) Approved amount is credited to your bank account. Pre-authorisation is required for elective procedures above S$5,000.",
+    "tags": ["hospitalisation", "hospital", "medical", "claim", "admission", "inpatient"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_007",
+    "category": "Policy Terms",
+    "question": "What does deductible mean in my policy?",
+    "answer": "A deductible (also called excess) is the amount YOU pay out-of-pocket before your insurance kicks in. Example: If your deductible is S$500 and your claim is S$3,000, you pay S$500 and insurance covers S$2,500. Key points: Higher deductibles = lower premiums (you take more risk). Lower deductibles = higher premiums (insurance takes more risk). Deductibles reset each policy year. Some policies have per-claim deductibles, others have annual deductibles. Tip: Choose a deductible amount you can comfortably afford to pay in an emergency without financial strain.",
+    "tags": ["deductible", "excess", "out of pocket", "policy terms", "definition"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_008",
+    "category": "Policy Terms",
+    "question": "What is a premium and how is it calculated?",
+    "answer": "A premium is the regular payment you make to keep your insurance policy active — monthly, quarterly, or annually. Factors that affect your premium: Age (older = higher premium for life/health). Gender (affects certain policy types). Health status and medical history. Coverage amount and policy type. Deductible chosen (higher deductible = lower premium). Occupation risk level. Lifestyle factors (smoker vs non-smoker). Claims history. Location. Premiums are reviewed annually. Missing a premium payment triggers a grace period of 30 days — pay within this period to avoid policy lapse.",
+    "tags": ["premium", "payment", "calculated", "cost", "price", "insurance payment"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_009",
+    "category": "Policy Terms",
+    "question": "What is the difference between sum assured and sum insured?",
+    "answer": "Sum Assured is used in LIFE insurance — it is the guaranteed amount paid to your beneficiary upon your death or at policy maturity. Example: S$500,000 sum assured means your family receives S$500,000 if you pass away. Sum Insured is used in GENERAL insurance (home, car, health) — it is the maximum amount the insurer will pay for a claim. Example: S$100,000 sum insured on your home means maximum payout for damage is S$100,000. Key difference: Sum Assured is a fixed guaranteed payout. Sum Insured is a maximum limit. Always ensure your sum insured reflects actual replacement value to avoid being underinsured.",
+    "tags": ["sum assured", "sum insured", "coverage amount", "payout", "definition"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_010",
+    "category": "Policy Terms",
+    "question": "What are policy exclusions?",
+    "answer": "Policy exclusions are specific situations, events, or conditions that your insurance policy does NOT cover. Common exclusions include: Pre-existing medical conditions (unless declared and accepted). Self-inflicted injuries. War, terrorism, or nuclear events. Criminal acts or illegal activities. Extreme sports unless specifically added. Cosmetic procedures. Drug or alcohol-related incidents. Wear and tear or gradual deterioration. Always read the exclusions section carefully before purchasing. You can sometimes pay extra to remove certain exclusions (called exclusion waivers). Undisclosed pre-existing conditions are the most common reason claims are denied.",
+    "tags": ["exclusions", "not covered", "policy terms", "limitations", "what is excluded"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_011",
+    "category": "Policy Terms",
+    "question": "What is a waiting period in insurance?",
+    "answer": "A waiting period is the time you must wait after purchasing a policy before certain benefits become active. Common waiting periods: Health insurance: 30-90 days for general illness (but accidents are covered immediately). Critical illness: 90 days waiting period. Maternity benefits: typically 10-12 months. Dental benefits: 3-6 months. Why waiting periods exist: They prevent people from buying insurance only when they are already sick. During a waiting period, if you make a claim for a condition subject to the wait, it will be rejected. Always check your policy schedule for specific waiting periods.",
+    "tags": ["waiting period", "policy terms", "active", "coverage start", "when covered"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_012",
+    "category": "Policy Terms",
+    "question": "What is co-payment in health insurance?",
+    "answer": "Co-payment (or co-pay) is the percentage of medical costs you share with the insurer after your deductible is met. Example: 10% co-payment on a S$10,000 hospital bill means you pay S$1,000 and insurance pays S$9,000. MediShield Life in Singapore has a co-insurance component that decreases as bills get higher (10% on first S$5,000, lower tiers above that). Why co-payment exists: It discourages unnecessary medical claims and keeps premiums affordable. Some Integrated Shield Plans (IPs) offer co-payment riders that cover your share, resulting in nearly full coverage. Check if your plan has a co-payment cap to limit your maximum out-of-pocket.",
+    "tags": ["co-payment", "copay", "co-insurance", "health insurance", "cost sharing"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_013",
+    "category": "Life Insurance",
+    "question": "What is the difference between term and whole life insurance?",
+    "answer": "Term Life Insurance: Covers you for a fixed period (10, 20, 30 years). Lower premiums. No cash value — pure protection. Payout only if you die within the term. Best for: Young families needing maximum coverage at low cost. Whole Life Insurance: Covers you for your entire life. Higher premiums. Builds cash value over time (savings component). Guaranteed payout whenever you die. Can be surrendered for cash value. Best for: Long-term wealth planning, estate planning, legacy creation. Simple rule: If you need S$1M coverage on a budget → Term. If you want lifelong protection + savings → Whole Life. Many financial advisors recommend 'buy term, invest the rest' strategy.",
+    "tags": ["term life", "whole life", "life insurance", "difference", "comparison", "coverage type"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_014",
+    "category": "Life Insurance",
+    "question": "How do I nominate a beneficiary for my life insurance?",
+    "answer": "A beneficiary is the person who receives your life insurance payout when you pass away. How to nominate: 1) Complete a Nomination of Beneficiary form available online or at any branch. 2) You can nominate multiple beneficiaries and specify the percentage each receives. 3) Revocable nomination: You can change the beneficiary anytime without consent. 4) Irrevocable nomination (for spouse/children under Trust): Cannot be changed without beneficiary's consent — provides stronger protection. 5) Keep nominations updated after major life events (marriage, divorce, new child). If no beneficiary is nominated, the payout forms part of your estate and goes through probate — which can take years.",
+    "tags": ["beneficiary", "nominate", "life insurance", "payout", "nominee", "trust"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_015",
+    "category": "Life Insurance",
+    "question": "What is critical illness insurance and what does it cover?",
+    "answer": "Critical illness (CI) insurance pays a lump sum if you are diagnosed with a covered serious illness. Standard CI covers 37 critical illnesses as defined by the Life Insurance Association of Singapore including: Cancer (all major types). Heart attack. Stroke. Kidney failure. Major organ transplant. Coronary artery bypass surgery. Multiple sclerosis. Early CI plans also cover early-stage conditions. The lump sum (e.g., S$100,000-S$500,000) helps cover: Loss of income during treatment. Medical costs beyond MediShield limits. Home modifications. Debt repayment. There is a 90-day survival period for most CI claims — you must survive 30 days after diagnosis for the claim to be valid.",
+    "tags": ["critical illness", "CI", "cancer", "heart attack", "stroke", "serious illness", "lump sum"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_016",
+    "category": "Life Insurance",
+    "question": "What happens to my life insurance if I stop paying premiums?",
+    "answer": "If you miss a premium payment: Grace Period (30 days): Policy remains active. Pay within this period with no penalty. After grace period — policy lapses: For term insurance: coverage stops immediately. For whole life/endowment: Automatic Premium Loan (APL) may kick in — the insurer uses your cash value to pay premiums temporarily. Reduced Paid-Up: Policy continues at a reduced sum assured with no more premiums required. Extended Term: Your cash value buys term coverage for a fixed period. Reinstatement: You can reinstate a lapsed policy within 1-2 years by paying all overdue premiums + interest and possibly providing health declaration. Contact Great Eastern early if you are struggling — we have premium deferment options.",
+    "tags": ["stop paying", "lapse", "missed premium", "grace period", "reinstate", "premium payment"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_017",
+    "category": "Life Insurance",
+    "question": "Can I take a loan against my life insurance policy?",
+    "answer": "Yes, if your life insurance policy has accumulated cash value (whole life, endowment), you can take a policy loan. Key details: Loan amount: typically up to 80-90% of the cash value. Interest rate: usually 5-7% per annum, lower than personal loans. No credit checks required — the cash value is your collateral. Repayment is flexible — no fixed schedule. If you don't repay, outstanding loan + interest is deducted from the death benefit or surrender value. How to apply: Login to My Account, complete Policy Loan form, or visit any branch. Funds are disbursed within 3-5 business days. This is often a better option than surrendering your policy.",
+    "tags": ["policy loan", "cash value", "borrow", "loan against policy", "life insurance loan"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_018",
+    "category": "Travel Insurance",
+    "question": "Am I covered if my luggage is lost during travel?",
+    "answer": "Yes, travel insurance covers lost, stolen, or damaged baggage. Coverage details: Claim the airline or transport provider first — they are primarily liable. Get a Property Irregularity Report (PIR) from the airline immediately. For theft: file a police report within 24 hours. Coverage typically includes: Lost baggage (up to S$3,000-S$5,000 per trip). Individual item limit (usually S$500-S$1,000 per item). Documents: PIR or police report, original receipts of lost items, airline confirmation of loss, completed claim form. Submit within 30 days of returning home. High-value items (cameras, laptops, jewellery) may need to be specifically listed for higher coverage.",
+    "tags": ["luggage", "lost", "baggage", "travel", "stolen", "missing bags", "travel insurance"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_019",
+    "category": "Travel Insurance",
+    "question": "Does travel insurance cover trip cancellation?",
+    "answer": "Yes, trip cancellation is covered for specific reasons. Covered reasons: Serious illness or injury (you or immediate family). Death of insured or immediate family member. Natural disasters at destination. Serious damage to your home requiring presence. Compulsory quarantine. Jury duty. Terrorism at destination (check policy). Not covered: Change of mind. Work commitments (unless Cancel For Any Reason add-on purchased). Pre-existing conditions unless declared. Pandemic-related cancellation (varies by policy — check your specific plan). Claim process: Cancel as soon as you know, collect refunds from airline/hotel first, then claim the unrecoverable costs. Keep all booking receipts and cancellation confirmation.",
+    "tags": ["trip cancellation", "cancel trip", "travel insurance", "refund", "cancel for any reason"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_020",
+    "category": "Travel Insurance",
+    "question": "What medical coverage does travel insurance provide overseas?",
+    "answer": "Travel insurance provides emergency medical coverage overseas including: Emergency hospitalisation and surgery. Emergency medical evacuation to Singapore if local care is inadequate. Repatriation of mortal remains. Emergency dental treatment (for sudden pain/accident, not routine). Coverage limits: Medical expenses: S$250,000 to unlimited depending on plan. Medical evacuation: S$1,000,000 on most plans. Important: Call our 24-hour emergency hotline +65 6248 2000 BEFORE seeking treatment for non-emergency situations — we can pre-authorise and arrange cashless treatment at partner hospitals. Pre-existing conditions are generally not covered unless you purchased a pre-existing condition waiver.",
+    "tags": ["medical", "overseas", "travel insurance", "emergency", "hospitalisation abroad", "evacuation"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_021",
+    "category": "Travel Insurance",
+    "question": "What should I do if I have a medical emergency abroad?",
+    "answer": "Steps to take during overseas medical emergency: 1) Seek emergency treatment immediately — your life comes first. 2) Call Great Eastern Emergency Assistance: +65 6248 2000 (24/7). 3) Identify yourself as a Great Eastern travel insurance policyholder. 4) The emergency team will: coordinate with local hospital, arrange cashless payment if possible, organise medical evacuation if needed. 5) Keep ALL receipts, medical reports, and discharge summaries. 6) Submit claim within 30 days of returning to Singapore. Do NOT delay calling us — some benefits require prior authorisation. Your family members can call on your behalf if you are incapacitated.",
+    "tags": ["medical emergency", "abroad", "overseas", "travel", "emergency hotline", "what to do"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_022",
+    "category": "Travel Insurance",
+    "question": "Is travel insurance valid for all countries?",
+    "answer": "Most Great Eastern travel insurance plans cover worldwide travel with exceptions. NOT covered: Countries under Singapore government travel advisories (Do Not Travel level). Iran, North Korea, Syria, active war zones. Coverage may be restricted: High-risk destinations may have medical coverage limits. Adventure activities in certain countries may require add-ons. Annual multi-trip plans: usually cover trips up to 90 days per trip. Check before travelling: Ministry of Foreign Affairs Singapore travel advisories at mfa.gov.sg. Your policy schedule will list any geographical exclusions. Always purchase travel insurance before departing Singapore — you cannot buy it once you have left.",
+    "tags": ["countries", "travel insurance", "worldwide", "valid", "coverage area", "destinations"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_023",
+    "category": "Travel Insurance",
+    "question": "What is travel delay coverage and how does it work?",
+    "answer": "Travel delay benefit compensates you for unexpected delays to your scheduled transport. How it works: Trigger: Delay of 6 hours or more (some plans 3 hours) beyond original departure time. Cause: Must be due to strike, riot, bad weather, mechanical breakdown — not within your control. Benefit: Cash payout typically S$100-S$200 per 6-hour block, up to S$1,000-S$1,500 total. Documents needed: Written confirmation from airline/transport company stating delay reason and duration. Claim within 30 days of return. Note: The delay must be to your OUTBOUND or INBOUND travel — not connecting flights, unless your policy specifically covers it. Keep all meal receipts during delay for additional expense claims.",
+    "tags": ["travel delay", "flight delay", "delay coverage", "travel insurance", "delayed flight", "compensation"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_024",
+    "category": "Health Insurance",
+    "question": "What is MediShield Life and how is it different from private insurance?",
+    "answer": "MediShield Life is Singapore's compulsory basic health insurance administered by CPF Board. Key features: Covers all Singaporeans and PRs automatically. Pays for B2/C class ward hospitalisation at restructured hospitals. Premiums paid via MedisaveAccount. Covers pre-existing conditions (unlike private insurance). Lifetime coverage — cannot be cancelled. Limitations: Does not cover private hospital stays fully. Has claim limits and deductibles. Integrated Shield Plans (IPs) from private insurers like Great Eastern top up MediShield Life to cover: Private hospitals, A/B1 class wards, higher daily ward costs, private specialist fees. Great Eastern's SupremeHealth IP integrates with MediShield Life so you pay only one premium that covers both.",
+    "tags": ["MediShield Life", "CPF", "health insurance", "Singapore", "government insurance", "Integrated Shield"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_025",
+    "category": "Health Insurance",
+    "question": "What is an Integrated Shield Plan?",
+    "answer": "An Integrated Shield Plan (IP) is a private health insurance plan that works together with MediShield Life to provide enhanced hospitalisation coverage. How it works: MediShield Life forms the base layer. The IP rider on top covers the gap between MediShield limits and actual bills. You pay one combined premium to your IP insurer (e.g., Great Eastern). Benefits of an IP: Choice of private hospitals and specialist doctors. Higher ward class coverage (A class or private). No or lower out-of-pocket costs. Same-day claims with panel hospitals. Great Eastern SupremeHealth Plans: Standard (restructured hospital up to B1). Enhanced (private hospital). Premier (maximum coverage, private hospital, no deductible with rider). Always compare based on your health needs and budget.",
+    "tags": ["Integrated Shield Plan", "IP", "SupremeHealth", "health insurance", "hospitalisation", "private hospital"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_026",
+    "category": "Health Insurance",
+    "question": "Does health insurance cover outpatient treatment and GP visits?",
+    "answer": "Standard hospitalisation plans do NOT cover outpatient GP visits. Coverage depends on your plan type: Basic hospitalisation (MediShield/IP): Inpatient only. No GP or specialist outpatient visits. Enhanced plans with outpatient riders: Covers specialist outpatient visits (limited per year). Some cover GP visits with a small co-payment. Corporate/group health insurance: Usually includes outpatient benefits. What IS typically covered in outpatient: Follow-up visits after hospitalisation (within 90 days). Day surgery. Cancer outpatient treatment (chemotherapy, radiotherapy). Dialysis. Renal failure treatment. Tip: If your plan lacks outpatient cover, use Medisave for approved outpatient treatments at polyclinics and specialist outpatient clinics.",
+    "tags": ["outpatient", "GP", "doctor visit", "health insurance", "coverage", "polyclinic"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_027",
+    "category": "Health Insurance",
+    "question": "What is a pre-authorisation and when do I need it?",
+    "answer": "Pre-authorisation (pre-auth) is advance approval from your insurer before receiving certain medical treatments. When is it required: Elective (non-emergency) surgeries. Planned hospitalisations. Expensive diagnostic procedures (MRI, CT scan above certain costs). Specialist referrals under managed care plans. How to get pre-auth: Doctor submits a pre-authorisation request to Great Eastern. We review medical necessity within 1-3 business days. Approval or alternative recommendation is communicated. Emergency situations: Pre-auth is NOT required — get treatment immediately and notify us within 24-48 hours. Consequence of not getting pre-auth: Your claim may be reduced or denied for planned procedures. Always ask your doctor if pre-auth is needed before proceeding.",
+    "tags": ["pre-authorisation", "pre-auth", "approval", "health insurance", "planned surgery", "prior approval"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_028",
+    "category": "Health Insurance",
+    "question": "Can I use my Medisave to pay health insurance premiums?",
+    "answer": "Yes, Medisave can be used to pay premiums for approved insurance plans with limits. What you can pay with Medisave: MediShield Life premiums: Fully payable via Medisave. Integrated Shield Plan (IP) premiums: Medisave can cover the MediShield Life portion + up to S$600/year for the additional IP component. CareShield Life premiums: Payable via Medisave. IP Rider premiums: Must be paid in CASH — Medisave cannot be used for riders. Annual Medisave withdrawal limits apply per person. Using Medisave: This is automatic for MediShield Life. For IPs, you designate your Medisave account when enrolling. The remaining premium after Medisave is deducted from cash/GIRO.",
+    "tags": ["Medisave", "CPF", "premium payment", "health insurance", "IP", "Integrated Shield"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_029",
+    "category": "Billing",
+    "question": "How can I pay my insurance premium?",
+    "answer": "Great Eastern offers multiple premium payment methods: GIRO (recommended): Auto-debit from your bank account on a fixed date. Set up once and never miss a payment. Online Banking: Pay via internet banking using policy number as reference. PayNow/PayLah: Transfer to Great Eastern PayNow UEN. NETS / Cheque: At any Great Eastern branch or AXS station. AXS Stations: Available islandwide for cash/NETS payment. Cash payment: At Great Eastern branches only. Automatic Deduction (CPF Medisave): For eligible health insurance premiums. Tip: GIRO is strongly recommended — prevents accidental policy lapse and earns no-claims discount continuity. Set up GIRO via My Account portal.",
+    "tags": ["premium payment", "how to pay", "GIRO", "billing", "payment method", "pay insurance"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_030",
+    "category": "Billing",
+    "question": "How do I update my bank account details for GIRO payment?",
+    "answer": "To update your GIRO bank account for premium payment: Option 1 — Online: Login to My Account at greateasternlife.com. Go to 'Payment Details'. Select 'Update GIRO'. Fill in new bank account details and submit. Changes take effect within 1-2 billing cycles. Option 2 — Branch visit: Bring original NRIC and new bank passbook/statement. Complete GIRO Amendment form. Option 3 — Mail: Download GIRO Amendment form from website. Submit signed form with supporting documents. Important: Continue paying via other methods until GIRO is confirmed active. You will receive a confirmation letter within 2-3 weeks. Supported banks: DBS/POSB, OCBC, UOB, Citibank, Standard Chartered, HSBC.",
+    "tags": ["GIRO", "bank account", "update", "billing", "payment details", "change bank"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_031",
+    "category": "Billing",
+    "question": "What happens if I miss a premium payment?",
+    "answer": "Missing a premium payment triggers the following sequence: Day 1-30 (Grace Period): Policy remains FULLY active. You can pay anytime during this period with no penalty or interest. Day 31+ (Policy Lapses): Coverage stops immediately. No claims accepted for events after lapse date. For policies with cash value: Automatic Premium Loan (APL) may maintain coverage temporarily using your cash value. Reinstatement: Within 1 year: Submit reinstatement form + pay all overdue premiums + interest. Within 2 years: Above + fresh health declaration required. After 2 years: Policy usually cannot be reinstated. Action: Contact Great Eastern immediately at 1800-248-2000 if you cannot pay — we offer premium deferment and restructuring options.",
+    "tags": ["missed payment", "lapse", "grace period", "premium", "billing", "policy lapse"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_032",
+    "category": "Billing",
+    "question": "How do I get a copy of my premium payment receipt?",
+    "answer": "You can retrieve premium payment receipts through the following: Online — My Account Portal: Login to greateasternlife.com. Navigate to 'My Policies' → select policy → 'Payment History'. Download or print receipts for up to 3 years. Email: Your receipt is automatically emailed to your registered email after each GIRO deduction. Contact Centre: Call 1800-248-2000 and request a receipt — emailed within 1 business day. Branch: Visit any Great Eastern branch with your NRIC and policy number. Physical receipts are printed on the spot. For income tax purposes (insurance premium relief): Download the yearly premium summary from My Account for IRAS submission.",
+    "tags": ["receipt", "premium", "payment history", "billing", "proof of payment", "tax"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_033",
+    "category": "Billing",
+    "question": "Can I change my premium payment frequency?",
+    "answer": "Yes, you can change how often you pay your premium. Available frequencies: Monthly, Quarterly, Semi-annually, Annually. How to change: Login to My Account and go to 'My Policies'. Select the policy and choose 'Change Payment Frequency'. Or submit a request at any branch or via email to customerservice@greateasternlife.com. Note: Changing from monthly to annual usually gives a small discount (2-5%). Changing from annual to monthly slightly increases total annual cost. Annual payment is recommended for savings and simpler tracking. Effective date: Changes usually apply from the next policy anniversary date. You will receive a confirmation with the new premium amount.",
+    "tags": ["payment frequency", "monthly", "annual", "billing", "change payment", "premium frequency"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_034",
+    "category": "Motor Insurance",
+    "question": "What is the difference between comprehensive and third party motor insurance?",
+    "answer": "Third Party Only (TPO) — Minimum legal requirement in Singapore: Covers damage you cause to OTHER people's vehicle or property. Covers injury to other people. Does NOT cover your own vehicle damage. Does NOT cover theft of your vehicle. Cheapest option. Comprehensive Motor Insurance: Covers everything in TPO PLUS: Damage to your own vehicle (accident, fire, flood). Theft of your vehicle. Personal accident for you and passengers. Medical expenses. Windscreen replacement. Additional riders available: NCD Protector, Roadside Assistance, Car Rental. Recommendation: Comprehensive is worth it for cars under 10 years old. For older cars with low market value, TPO may be more cost-effective.",
+    "tags": ["comprehensive", "third party", "motor insurance", "car insurance", "difference", "TPO"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_035",
+    "category": "Motor Insurance",
+    "question": "What is No Claim Discount (NCD) and how does it work?",
+    "answer": "No Claim Discount (NCD) is a reward for not making motor insurance claims. It reduces your premium. NCD scale in Singapore: 0 years claim-free: 0% discount. 1 year: 10% discount. 2 years: 20% discount. 3 years: 30% discount. 4 years: 40% discount. 5+ years: 50% discount (maximum). Important rules: NCD resets to 0% if you make a claim where you are at-fault. NCD is attached to the driver, not the vehicle — it transfers when you buy a new car or switch insurers. NCD Protector rider: Pay a small extra premium to protect your NCD even after one at-fault claim. NCD is verified through the Motor Insurance Database — insurers can check your NCD history.",
+    "tags": ["NCD", "no claim discount", "motor insurance", "discount", "premium reduction", "claim free"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_036",
+    "category": "Motor Insurance",
+    "question": "What should I do immediately after a car accident in Singapore?",
+    "answer": "Steps to take immediately after a car accident in Singapore: 1) Ensure Safety: Move to a safe spot, turn on hazard lights. 2) Check for Injuries: Call 999 (Police) if injuries or serious damage. 3) Exchange Information: Get the other driver's name, NRIC, contact number, vehicle plate number, and insurance company. 4) Take Photos: Document all damage, road positions, and the accident scene. 5) Do NOT admit fault or make any payment at the scene. 6) Report to Insurer within 24 hours: Call Great Eastern Motor Claims hotline 1800-248-2000 (24/7). 7) Report to Police within 24 hours if: There are injuries. Government vehicle involved. Hit-and-run. Foreigner involved. 8) Bring vehicle to authorised workshop — do not repair before insurer inspection.",
+    "tags": ["car accident", "accident", "what to do", "motor", "steps", "emergency", "Singapore"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_037",
+    "category": "Policy Management",
+    "question": "How do I update my personal details on my insurance policy?",
+    "answer": "Keeping your personal details updated ensures smooth claims processing. Details you can update: Contact number, email address, mailing address, bank account details, beneficiary information, NRIC (upon renewal of IC). How to update: Online — My Account: Login → Profile → Edit Details. Most changes are instant. Branch visit: Bring original NRIC and fill in amendment form. Email: Send request to customerservice@greateasternlife.com with supporting documents. Hotline: 1800-248-2000 for minor updates. Important: Name and date of birth changes require NRIC copy and may need branch visit. Address updates are crucial — policy documents and critical notices are sent to your registered address. Keep beneficiary details current especially after marriage, divorce, or new children.",
+    "tags": ["update details", "personal information", "policy management", "address", "contact", "beneficiary"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_038",
+    "category": "Policy Management",
+    "question": "How do I cancel or surrender my insurance policy?",
+    "answer": "Policy cancellation depends on policy type. For Term Insurance: Submit a written cancellation request via My Account, email, or branch. Coverage ends on cancellation date. No cash value returned. For Whole Life / Endowment (Surrender): You will receive the Surrender Value (cash value accumulated). Surrender value is usually less than total premiums paid in early years. Tax implications: Generally no tax on surrender proceeds in Singapore. Free Look Period (14 days from purchase): If you cancel within 14 days of receiving the policy, you get a FULL refund minus medical expenses incurred. Before surrendering: Consider a policy loan instead. Consider reduced paid-up option. Consult your financial adviser — surrender is irreversible.",
+    "tags": ["cancel", "surrender", "policy", "cancel policy", "terminate", "cash value", "free look"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_039",
+    "category": "Policy Management",
+    "question": "How do I add a rider to my existing insurance policy?",
+    "answer": "Riders are add-ons that enhance your existing policy coverage. Common riders available: Critical illness rider. Total and permanent disability (TPD) rider. Premium waiver rider (waives premiums if you become disabled). Accidental death benefit rider. NCD Protector (motor). Hospital cash benefit rider. How to add a rider: Contact your financial adviser or call 1800-248-2000. Complete a Supplementary Application form. Medical underwriting may be required depending on the rider type. Premium will be adjusted. Timing: Riders are easiest to add at policy inception. Adding later may require health declaration. Some riders have age limits (e.g., must add before age 60). Review annually — your protection needs change as life circumstances change.",
+    "tags": ["rider", "add-on", "enhance coverage", "policy", "supplement", "TPD", "critical illness rider"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_040",
+    "category": "Policy Management",
+    "question": "What is a free look period and can I get a refund?",
+    "answer": "The free look period is a 14-day window after receiving your policy documents during which you can cancel the policy for a full refund. This applies to: All life insurance policies. Health insurance policies. Investment-linked policies (ILPs). How it works: 14 calendar days from the date you RECEIVE the policy documents. Submit a written cancellation request within this period. Refund: Full premium paid is refunded. For ILPs (investment-linked): refund is market value of units at cancellation date (may differ from premium paid due to market movements). Medical examinations conducted are NOT refunded. Important: After 14 days, cancellation follows the normal surrender process and may not result in full refund. Read your policy carefully during the free look period.",
+    "tags": ["free look", "refund", "cancel policy", "14 days", "cooling off", "new policy"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_041",
+    "category": "Home Insurance",
+    "question": "What does home insurance cover in Singapore?",
+    "answer": "Home insurance in Singapore covers two main things: 1) Building/Structure Coverage (for HDB, usually covered by HDB Fire Insurance — mandatory): Covers damage to the structure, walls, fixtures, built-in fittings. Great Eastern home insurance supplements this for private properties or enhanced coverage. 2) Home Contents Coverage: Furniture, appliances, electronics, clothing, jewellery (up to sub-limits). Personal liability (if visitor is injured in your home). Alternative accommodation costs while home is repaired. What is typically NOT covered: Wear and tear. Gradual deterioration. Damage from pests/vermin. Flood (may need separate rider in flood-prone areas). Willful damage. Tip: Regularly update the sum insured for contents to reflect current replacement costs — underinsurance is common.",
+    "tags": ["home insurance", "HDB", "contents", "building", "fire", "home coverage", "Singapore"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_042",
+    "category": "Home Insurance",
+    "question": "Is home insurance compulsory in Singapore?",
+    "answer": "Partial answer — it depends on your property type. HDB Flats: HDB Fire Insurance is COMPULSORY for all HDB flat owners with outstanding HDB mortgage loans. It is basic — covers only the structure and original fittings, NOT contents. Private Properties with Mortgage: Most banks REQUIRE fire insurance as a mortgage condition. Home contents insurance is OPTIONAL but strongly recommended. Private Properties (fully paid): No legal requirement, but highly recommended. Great Eastern HomeAssure Plan: Covers contents, personal liability, alternative accommodation, and domestic helpers. From as low as S$150/year. Why get contents insurance even if not required: A single home fire can destroy S$50,000-S$100,000 worth of contents. Contents insurance gives you peace of mind at minimal cost.",
+    "tags": ["home insurance", "compulsory", "HDB", "mandatory", "Singapore", "fire insurance", "required"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_043",
+    "category": "General",
+    "question": "How do I contact Great Eastern customer service?",
+    "answer": "Great Eastern customer service contact options: Phone: 1800-248-2000 (toll-free in Singapore), +65 6248 2000 (from overseas). Available: Monday–Friday 8:45am–5:30pm, Saturday 8:45am–1:00pm. 24-hour Emergency Assistance (travel/medical): +65 6248 2000. Online: My Account portal at greateasternlife.com. Email: customerservice@greateasternlife.com (response within 2 business days). Branches: Multiple locations across Singapore — find nearest branch on website. Self-service via My Account: Policy info, premium payment, claim submission, document download — available 24/7. WhatsApp: +65 8111 2222 for general enquiries (business hours). Walk-in: Bring NRIC for identity verification at any branch.",
+    "tags": ["contact", "customer service", "hotline", "phone", "email", "Great Eastern", "help"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_044",
+    "category": "General",
+    "question": "How do I file a complaint about Great Eastern?",
+    "answer": "If you have a complaint about Great Eastern: Step 1 — Contact Great Eastern directly: Call 1800-248-2000 or email customerservice@greateasternlife.com. Most complaints are resolved within 5-10 business days. Step 2 — Escalate to Great Eastern Complaints Team: If unresolved, write to our complaints team at complaintsteam@greateasternlife.com. Response within 14 business days. Step 3 — FIDReC (Financial Industry Disputes Resolution Centre): Free, independent dispute resolution for consumers. Handle disputes up to S$100,000. Website: www.fidrec.com.sg. Step 4 — Monetary Authority of Singapore (MAS): For regulatory breaches. File at www.mas.gov.sg/complaint. Keep all correspondence, policy documents, and evidence. Most disputes are resolved at Step 1-2.",
+    "tags": ["complaint", "dispute", "escalate", "FIDReC", "MAS", "feedback", "dissatisfied"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  },
+  {
+    "id": "faq_045",
+    "category": "General",
+    "question": "How do I access my policy documents online?",
+    "answer": "Accessing your policy documents online: Step 1: Go to greateasternlife.com and click 'My Account'. Step 2: Login with SingPass (MyInfo) or your username/password. Step 3: Go to 'My Policies' to see all your active policies. Step 4: Click on any policy to view: Policy schedule, benefit illustration, premium notices, claims history, correspondence letters. Download options: PDF download available for all documents. Documents stored for up to 7 years. First-time setup: Register for My Account using your NRIC and policy number. Verification via email or SMS OTP. Paperless option: Opt for e-statements to receive all documents via email instead of post — environmentally friendly and faster. If you cannot find a document, call 1800-248-2000.",
+    "tags": ["policy documents", "online", "My Account", "download", "access", "policy schedule", "portal"],
+    "source_url": "https://www.greateasternlife.com/sg/en/customer-services/guides.html"
+  }
+]

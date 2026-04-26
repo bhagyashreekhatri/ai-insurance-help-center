@@ -1,0 +1,27 @@
+# ── Secrets — NEVER commit these ──────────────────────────────────────────────
+.env
+*.env.local
+
+# ── Python ────────────────────────────────────────────────────────────────────
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── Node / Next.js ────────────────────────────────────────────────────────────
+web/node_modules/
+web/.next/
+web/tsconfig.tsbuildinfo
+frontend/node_modules/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Editor ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp

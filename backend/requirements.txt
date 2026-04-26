@@ -1,0 +1,23 @@
+# FastAPI — web framework
+fastapi
+uvicorn[standard]
+
+# LangChain — RAG pipeline
+langchain
+langchain-core
+langchain-community
+
+# Groq — LLM chat generation (fast, free, no Gemini dependency)
+langchain-groq
+
+# LangGraph — agentic ReAct agent
+langgraph
+
+# FastEmbed — lightweight local embeddings via ONNX (no PyTorch, no NumPy conflicts)
+# Much lighter than sentence-transformers, purpose-built for RAG
+fastembed
+
+# Utilities
+pydantic
+python-dotenv
+httpx
